@@ -15,6 +15,7 @@ Currently focused on building, improving, and deploying real-world software proj
 - Python
 - C++
 - JavaScript
+- TypeScript
 
 **Backend Development**
 - FastAPI
@@ -45,50 +46,21 @@ Currently focused on building, improving, and deploying real-world software proj
 
 ## Featured Projects
 
-### MemoAI
-**AI-powered PDF assistant**
+### [MemoAI](https://github.com/Abdullah-PyDev/MemoAI)
+Ask questions about a PDF and get answers with page citations, so you can check them against the source.
 
-A document question-answering application that lets users upload PDFs and ask questions about their content.
+**Tech:** Python, FastAPI, React, TypeScript, FAISS, Sentence Transformers, Groq, SQLite. Includes tests and CI.
 
-- Built a RAG pipeline for document retrieval.
-- Uses sentence embeddings for semantic search.
-- FastAPI backend with a Streamlit interface.
-- Integrates LLM APIs to generate contextual answers.
+### [Noon](https://github.com/Abdullah-PyDev/Noon)
+A full-stack e-commerce app for the Qatar market, with English and Arabic content, user accounts and order management.
 
-**Tech:** Python, FastAPI, Streamlit, FAISS, Sentence Transformers, LLM APIs.
+**Tech:** React, TypeScript, Express, Supabase.
 
-### AI Voice Order Agent
-**Restaurant phone-order automation**
+### [Bizzmerce](https://github.com/Abdullah-PyDev/Bizzmerce) · [Live demo](https://bizzmerce.vercel.app)
+An all-in-one e-commerce management tool.
 
-An AI-powered voice application designed to handle restaurant phone calls and extract structured food orders from natural conversations.
-
-- Handles conversational voice interactions.
-- Extracts order information from spoken requests.
-- Connects AI capabilities with a practical business workflow.
-
-**Status:** In active development.
-
-### ANN Research
-**Neural network implementation from scratch**
-
-An educational implementation of an artificial neural network using Python and NumPy.
-
-- Manual forward propagation.
-- Manual backward propagation.
-- Focus on understanding the mathematics behind neural networks.
-
-**Tech:** Python, NumPy.
-
-### DSLogics Website
-**Software company website**
-
-A responsive website developed to present a software company's services and brand.
-
-- Custom interface and responsive layouts.
-- Interactive elements and animations.
-- Focus on clean presentation and usability.
-
-**Tech:** HTML, CSS, JavaScript, React.
+### [WSE Sydney Rebuild](https://github.com/Abdullah-PyDev/WSE-Sydney-Rebuild) · [Live demo](https://wse-sydney-rebuild.vercel.app)
+A website redesign focused on getting more quote requests and making the site easier for contractors to use.
 
 ---
 
