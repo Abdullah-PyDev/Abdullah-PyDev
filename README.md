@@ -57,10 +57,10 @@ A full-stack e-commerce app for the Qatar market, with English and Arabic conten
 **Tech:** React, TypeScript, Express, Supabase.
 
 ### [Bizzmerce](https://github.com/Abdullah-PyDev/Bizzmerce) · [Live demo](https://bizzmerce.vercel.app)
-An all-in-one e-commerce management tool.
+A front-end prototype landing page for an all-in-one e-commerce SaaS concept aimed at sellers in Pakistan, featuring an interactive dashboard preview and English/Urdu RTL support.
 
 ### [WSE Sydney Rebuild](https://github.com/Abdullah-PyDev/WSE-Sydney-Rebuild) · [Live demo](https://wse-sydney-rebuild.vercel.app)
-A website redesign focused on getting more quote requests and making the site easier for contractors to use.
+A conversion-focused website redesign for water and sewer infrastructure estimating services in Greater Sydney, built to streamline BOQ quote requests.
 
 ---
 
@@ -92,6 +92,9 @@ I'm open to remote junior opportunities, internships, and paid project-based wor
 ## Let's Connect
 
 - **GitHub:** [Abdullah-PyDev](https://github.com/Abdullah-PyDev)
+- **Portfolio:** [Nextgen Portfolio](https://abdullah-pydev.github.io/Nextgen-Portfolio/)
+- **Email:** [f250039@cfd.nu.edu.pk](mailto:f250039@cfd.nu.edu.pk)
+<!-- Add LinkedIn URL here once ready -->
 
 Feel free to reach out if you're building something interesting or need help turning an idea into working software.
 
