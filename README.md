@@ -34,13 +34,13 @@
 
 ---
 
-## 🎮 Stop scrolling. Play my Assembly game.
+## 🎮 Play my Assembly game
 
-A side-scrolling Mario platformer in **16-bit 8086 assembly**: no libraries, no C runtime, running right in your browser. Built with Nawal Ali.
+<a href="https://abdullah-pydev.github.io/SuperMario-8086/"><img src="game.svg" width="100%" alt="Play my 8086 assembly platformer"></a>
 
-### [▶ PRESS START](https://abdullah-pydev.github.io/SuperMario-8086/) · [read the code](https://github.com/Abdullah-PyDev/SuperMario-8086)
+<p align="center">A side-scrolling platformer with no libraries and no C runtime, built with Nawal Ali. <a href="https://github.com/Abdullah-PyDev/SuperMario-8086">Read the code</a></p>
 
----
+## 👨‍💻 Meet the developer
 
 <div align="center">
 
