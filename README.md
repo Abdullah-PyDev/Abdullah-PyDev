@@ -17,13 +17,13 @@
 
 <div align="center">
 
-## 🔥 Live from my GitHub
+## Live from my GitHub
 
 <img src="https://streak-stats.demolab.com?user=Abdullah-PyDev&theme=github-dark-blue&hide_border=true" alt="Contribution streak" width="70%">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-PyDev&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%">
 
-## 🐍 Watch my contributions get eaten
+## Watch my contributions get eaten
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdullah-PyDev/Abdullah-PyDev/output/snake-dark.svg">
@@ -34,139 +34,97 @@
 
 ---
 
-## 🎮 Play my Assembly game
+## Play my Assembly game
 
 <a href="https://abdullah-pydev.github.io/SuperMario-8086/"><img src="game.svg" width="100%" alt="Play my 8086 assembly platformer"></a>
 
 <p align="center">A side-scrolling platformer with no libraries and no C runtime, built with Nawal Ali. <a href="https://github.com/Abdullah-PyDev/SuperMario-8086">Read the code</a></p>
 
-## 👨‍💻 Meet the developer
+## Meet the developer
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=1400&color=7EE787&center=true&vCenter=true&width=700&height=40&lines=Hi%2C+I%27m+Abdullah+Shafiq;I+build+backends+with+Python+and+FastAPI;I+make+LLMs+do+useful+work;Currently+learning+AI+agents+and+MCP" alt="Hi, I'm Abdullah Shafiq, a Python backend developer building with LLMs">
+</p>
 
 <div align="center">
 
 <img src="./header.svg" alt="GET /abdullah → 200 OK: Abdullah Shafiq, Python Developer" width="100%">
 
-### You found a human API. Pick an endpoint. 👇
-
 </div>
 
-<details>
-<summary><code>GET</code> <b>/inspiration</b> — why Sultan Mehmet?</summary>
-<br>
+## Things I've built
 
-At 21, Mehmed II took Constantinople. When a chain blocked the harbour, he had ships hauled over land to get around it. That's how I like to approach a blocked problem: find another route.
-
-</details>
-
-<details open>
-<summary><code>GET</code> <b>/about</b> — who is this?</summary>
-<br>
-
-I build backend applications and practical AI-powered systems using **Python**, **FastAPI** and **LLM integrations**.
-
-I like turning AI capabilities into useful products: document intelligence, retrieval systems, workflow automation and voice-based applications.
-
-</details>
-
-<details open>
-<summary><code>GET</code> <b>/projects/ai</b> — AI that does real work</summary>
-<br>
-
-| Project | What it does | Built with |
-|---|---|---|
-| 📄 [**MemoAI**](https://github.com/Abdullah-PyDev/MemoAI) | Ask a PDF questions and get answers with page citations | FastAPI · React · FAISS · Groq |
-| 🕸️ [**Codependency**](https://github.com/Abdullah-PyDev/Codependency) *(early development)* | Graph RAG for codebases: parses Python repos today, plain-English Q&A is next | Python |
-
-</details>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=1400&color=A371F7&center=false&vCenter=true&width=760&height=40&lines=GET+%2Fmemoai++200+OK;Ask+your+PDF+a+question;Get+an+answer+with+its+page+number" alt="GET /memoai: Ask your PDF a question. Get an answer with its page number.">
 
 <details>
-<summary><code>GET</code> <b>/projects/web</b> — products and websites</summary>
+<summary>View response</summary>
 <br>
 
-| Project | What it is | See it |
-|---|---|---|
-| 🛒 [**Noon**](https://github.com/Abdullah-PyDev/Noon) | Full-stack e-commerce app for Qatar, English and Arabic | React · Express · Supabase |
-| 📦 [**Bizzmerce**](https://github.com/Abdullah-PyDev/Bizzmerce) | Prototype landing page for e-commerce sellers in Pakistan | [Live](https://bizzmerce.vercel.app) |
-| 🏗️ [**WSE Sydney**](https://github.com/Abdullah-PyDev/WSE-Sydney-Rebuild) | Redesign built to increase quote requests | [Live](https://wse-sydney-rebuild.vercel.app) |
-| 🦷 [**Dental Fix**](https://github.com/Abdullah-PyDev/Dental-Fix-by-Dr-Asad) | Dental clinic website with appointment form | [Live](https://dental-fix-by-dr-asad.vercel.app) |
-| 🤟 [**Linguasign**](https://github.com/Abdullah-PyDev/Linguasign) | Multi-page rebuild with light and dark themes | HTML |
-| ✨ [**Portfolio**](https://github.com/Abdullah-PyDev/Nextgen-Portfolio) | My love letter to CSS animations | [Live](https://abdullah-pydev.github.io/Nextgen-Portfolio/) |
+Upload a PDF, ask in plain English, and check every answer against the page it cites.
+
+<sub>FastAPI, React, TypeScript, FAISS, Sentence Transformers, Groq</sub>
+
+<a href="https://github.com/Abdullah-PyDev/MemoAI"><b>Open MemoAI</b></a>
 
 </details>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=1400&color=58A6FF&center=false&vCenter=true&width=760&height=40&lines=GET+%2Fcodependency++200+OK;See+how+a+codebase+connects;In+early+development" alt="GET /codependency: See how a codebase connects. In early development.">
 
 <details>
-<summary><code>GET</code> <b>/projects/low-level</b> — close to the metal</summary>
+<summary>View response</summary>
 <br>
 
-| Project | What it is |
-|---|---|
-| 🅿️ [**ParkSense**](https://github.com/Abdullah-PyDev/ParkSense) | Smart parking in C++: priority queue, BST, min-heap, hash table and graph, with a web dashboard |
-| ♟️ [**Chess**](https://github.com/Abdullah-PyDev/chess-game) | Console chess with check and checkmate detection |
-| 🧬 [**Serialization**](https://github.com/Abdullah-PyDev/Multi-Format-Data-Serialization) | Memory-efficient storage for mixed sensor data |
+It reads a Python repository and extracts its functions, classes and calls today. The code graph and plain-English Q&amp;A are planned.
+
+<sub>Python</sub>
+
+<a href="https://github.com/Abdullah-PyDev/Codependency"><b>Open Codependency</b></a>
 
 </details>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=1400&color=FF7B72&center=false&vCenter=true&width=760&height=40&lines=GET+%2Fparksense++200+OK;A+50-slot+car+park+in+C%2B%2B;Run+by+five+classic+data+structures" alt="GET /parksense: A 50-slot car park in C++. Run by five classic data structures.">
 
 <details>
-<summary><code>GET</code> <b>/stack</b> — what's under the hood?</summary>
+<summary>View response</summary>
 <br>
 
-| Layer | Tools |
-|---|---|
-| **Languages** | Python · C++ · JavaScript · TypeScript |
-| **Backend** | FastAPI · REST APIs · Pydantic · SQLite |
-| **AI / LLM** | Gemini API · OpenAI API · RAG · Embeddings · Semantic search · Sentence Transformers · Workflow automation |
-| **Frontend & Data** | React · Streamlit · HTML/CSS · NumPy · Pandas |
-| **Tools** | Git · GitHub · VS Code · Docker *(learning)* |
+Assigns slots, queues cars when full and gives directions to each space, from a terminal or a web dashboard.
+
+<sub>C++: priority queue, binary search tree, min-heap, hash table, graph</sub>
+
+<a href="https://github.com/Abdullah-PyDev/ParkSense"><b>Open ParkSense</b></a>
 
 </details>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=1400&color=E3B341&center=false&vCenter=true&width=760&height=40&lines=GET+%2Fnoon++200+OK;An+online+store+for+Qatar;In+English+and+Arabic" alt="GET /noon: An online store for Qatar. In English and Arabic.">
 
 <details>
-<summary><code>POST</code> <b>/idea</b> — what happens when you bring me one?</summary>
+<summary>View response</summary>
 <br>
 
-```mermaid
-flowchart LR
-    A([💡 Your idea]) --> B[FastAPI backend]
-    B --> C[Retrieval + LLM]
-    C --> D[Test & improve]
-    D --> E([🚀 Deployed])
-    D -.-> B
-```
+A full-stack e-commerce app with user accounts and order management.
+
+<sub>React, TypeScript, Express, Supabase</sub>
+
+<a href="https://github.com/Abdullah-PyDev/Noon"><b>Open Noon</b></a>
 
 </details>
 
-<details>
-<summary><code>GET</code> <b>/now</b> — what I'm learning</summary>
-<br>
+<p align="center">Also: <a href="https://bizzmerce.vercel.app">Bizzmerce</a> · <a href="https://wse-sydney-rebuild.vercel.app">WSE Sydney</a> · <a href="https://dental-fix-by-dr-asad.vercel.app">Dental Fix</a> · <a href="https://github.com/Abdullah-PyDev?tab=repositories">all repositories</a></p>
 
-Agentic AI · Google Agent Development Kit · Multi-agent workflows · Model Context Protocol · Docker and deployment · Production-ready AI engineering
-
-</details>
-
-## 🛠️ Latest builds
-
-<!--LATEST:START-->
-- [**Codependency**](https://github.com/Abdullah-PyDev/Codependency) · Python · 2026-12-29
-- [**SuperMario-8086**](https://github.com/Abdullah-PyDev/SuperMario-8086) · Assembly · 2026-12-28
-- [**MemoAI**](https://github.com/Abdullah-PyDev/MemoAI) · TypeScript · 2026-12-28
-- [**chess-game**](https://github.com/Abdullah-PyDev/chess-game) · C++ · 2026-12-27
-- [**Nextgen-Portfolio**](https://github.com/Abdullah-PyDev/Nextgen-Portfolio) · CSS · 2026-12-27
-<!--LATEST:END-->
-
-<details open>
-<summary><code>POST</code> <b>/contact</b> — let's build something</summary>
-<br>
-
-I'm open to **remote junior roles, internships and paid project work** in Python backends, FastAPI, RAG and LLM apps, and AI automation.
-
-📫 [f250039@cfd.nu.edu.pk](mailto:f250039@cfd.nu.edu.pk) · 🌐 [Portfolio](https://abdullah-pydev.github.io/Nextgen-Portfolio/)
-
-</details>
-
----
+## Let's work together
 
 <div align="center">
 
-*Building, learning, and shipping, one project at a time.*
+Open to remote junior roles, internships and paid project work.
+
+<a href="mailto:f250039@cfd.nu.edu.pk"><img src="https://img.shields.io/badge/Email_me-c0392b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+<a href="https://abdullah-pydev.github.io/Nextgen-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge" alt="Portfolio"></a>
 
 </div>
