@@ -20,11 +20,11 @@
 <!--CHESS:START-->
 <div align="center">
 
-<img src="chess/board.svg?v=0" alt="Current chess board" width="400">
+<img src="chess/board.svg?v=1" alt="Current chess board" width="400">
 
-New game. Make the first move!
+Last move: **e4** by @Abdullah-PyDev
 
-**White to move.** Pick a move, then press **Create** on the page that opens.
+**Black to move.** Pick a move, then press **Create** on the page that opens.
 
 </div>
 
@@ -33,16 +33,16 @@ New game. Make the first move!
 
 | Piece | Move to |
 |---|---|
-| Pawn a2 | [a3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ca2a3&body=Just+press+Create+to+play+this+move.) [a4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ca2a4&body=Just+press+Create+to+play+this+move.) |
-| Knight b1 | [c3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb1c3&body=Just+press+Create+to+play+this+move.) [a3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb1a3&body=Just+press+Create+to+play+this+move.) |
-| Pawn b2 | [b3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb2b3&body=Just+press+Create+to+play+this+move.) [b4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb2b4&body=Just+press+Create+to+play+this+move.) |
-| Pawn c2 | [c3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cc2c3&body=Just+press+Create+to+play+this+move.) [c4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cc2c4&body=Just+press+Create+to+play+this+move.) |
-| Pawn d2 | [d3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cd2d3&body=Just+press+Create+to+play+this+move.) [d4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cd2d4&body=Just+press+Create+to+play+this+move.) |
-| Pawn e2 | [e3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ce2e3&body=Just+press+Create+to+play+this+move.) [e4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ce2e4&body=Just+press+Create+to+play+this+move.) |
-| Pawn f2 | [f3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cf2f3&body=Just+press+Create+to+play+this+move.) [f4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cf2f4&body=Just+press+Create+to+play+this+move.) |
-| Knight g1 | [h3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg1h3&body=Just+press+Create+to+play+this+move.) [f3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg1f3&body=Just+press+Create+to+play+this+move.) |
-| Pawn g2 | [g3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg2g3&body=Just+press+Create+to+play+this+move.) [g4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg2g4&body=Just+press+Create+to+play+this+move.) |
-| Pawn h2 | [h3](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ch2h3&body=Just+press+Create+to+play+this+move.) [h4](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ch2h4&body=Just+press+Create+to+play+this+move.) |
+| Pawn a7 | [a6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ca7a6&body=Just+press+Create+to+play+this+move.) [a5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ca7a5&body=Just+press+Create+to+play+this+move.) |
+| Pawn b7 | [b6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb7b6&body=Just+press+Create+to+play+this+move.) [b5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb7b5&body=Just+press+Create+to+play+this+move.) |
+| Knight b8 | [c6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb8c6&body=Just+press+Create+to+play+this+move.) [a6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cb8a6&body=Just+press+Create+to+play+this+move.) |
+| Pawn c7 | [c6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cc7c6&body=Just+press+Create+to+play+this+move.) [c5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cc7c5&body=Just+press+Create+to+play+this+move.) |
+| Pawn d7 | [d6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cd7d6&body=Just+press+Create+to+play+this+move.) [d5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cd7d5&body=Just+press+Create+to+play+this+move.) |
+| Pawn e7 | [e6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ce7e6&body=Just+press+Create+to+play+this+move.) [e5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ce7e5&body=Just+press+Create+to+play+this+move.) |
+| Pawn f7 | [f6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cf7f6&body=Just+press+Create+to+play+this+move.) [f5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cf7f5&body=Just+press+Create+to+play+this+move.) |
+| Pawn g7 | [g6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg7g6&body=Just+press+Create+to+play+this+move.) [g5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg7g5&body=Just+press+Create+to+play+this+move.) |
+| Knight g8 | [h6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg8h6&body=Just+press+Create+to+play+this+move.) [f6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Cg8f6&body=Just+press+Create+to+play+this+move.) |
+| Pawn h7 | [h6](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ch7h6&body=Just+press+Create+to+play+this+move.) [h5](https://github.com/Abdullah-PyDev/Abdullah-PyDev/issues/new?title=chess%7Ch7h5&body=Just+press+Create+to+play+this+move.) |
 
 </details>
 <!--CHESS:END-->
