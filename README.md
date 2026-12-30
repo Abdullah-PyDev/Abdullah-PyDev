@@ -2,32 +2,64 @@
 
 <img src="conquest.svg" alt="Inspired by Fatih Sultan Mehmet: if the sea is blocked, carry the ships over the hill" width="100%">
 
-<!--conquest-button-->
-<h2><a href="https://abdullah-pydev.github.io/Abdullah-PyDev/">⛵ PLAY MY CONQUEST MAP ⛵</a></h2>
 
-<img src="https://streak-stats.demolab.com?user=Abdullah-PyDev&hide_border=true&background=1a0a14&ring=f5d76e&fire=f5d76e&currStreakNum=f5e6c8&sideNums=f5d76e&currStreakLabel=f5d76e&sideLabels=f5e6c8&dates=c9a227&stroke=7a1420" width="100%" alt="Contribution streak">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-PyDev&hide_border=true&area=true&bg_color=1a0a14&color=f5e6c8&line=f5d76e&point=ffffff&area_color=c0392b&custom_title=The%20Campaign%20Log" width="100%" alt="Contribution activity">
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=700&color=7EE787&center=true&vCenter=true&width=700&lines=I+build+backends+with+FastAPI;I+turn+LLMs+into+useful+products;I+also+wrote+Mario+in+Assembly;Scroll+down+and+press+START" alt="I build backends with FastAPI and turn LLMs into useful products">
+
+<img src="https://skillicons.dev/icons?i=py,fastapi,cpp,ts,js,react,sqlite,docker,git,github,vscode&perline=11" alt="Python, FastAPI, C++, TypeScript, JavaScript, React, SQLite, Docker, Git, GitHub, VS Code">
+
+</div>
+
+---
+
+<div align="center">
+
+## 🔥 Live from my GitHub
+
+<img src="https://streak-stats.demolab.com?user=Abdullah-PyDev&theme=github-dark-blue&hide_border=true" alt="Contribution streak" width="70%">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-PyDev&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%">
+
+## 🐍 Watch my contributions get eaten
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdullah-PyDev/Abdullah-PyDev/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Abdullah-PyDev/Abdullah-PyDev/output/snake.svg" alt="Snake eating the contribution graph" width="100%">
 </picture>
 
-## ⚔️ Choose your conquest
+</div>
 
-<a href="https://abdullah-pydev.github.io/SuperMario-8086/"><img src="cards/mario.svg" width="49%" alt="Play Super Mario 8086, built with Nawal Ali"></a>
-<a href="https://github.com/Abdullah-PyDev/MemoAI"><img src="cards/memo.svg" width="49%" alt="MemoAI"></a>
-<a href="https://github.com/Abdullah-PyDev/Codependency"><img src="cards/graph.svg" width="49%" alt="Codependency, early development"></a>
-<a href="https://github.com/Abdullah-PyDev/ParkSense"><img src="cards/park.svg" width="49%" alt="ParkSense"></a>
-<a href="https://github.com/Abdullah-PyDev/Noon"><img src="cards/noon.svg" width="49%" alt="Noon"></a>
-<a href="https://wse-sydney-rebuild.vercel.app"><img src="cards/wse.svg" width="49%" alt="WSE Sydney rebuild"></a>
+---
 
-<sub>Mario was built with Nawal Ali. Click any card.</sub>
+## 🎮 Stop scrolling. Play my Assembly game.
+
+A side-scrolling Mario platformer in **16-bit 8086 assembly**: no libraries, no C runtime, running right in your browser. Built with Nawal Ali.
+
+### [▶ PRESS START](https://abdullah-pydev.github.io/SuperMario-8086/) · [read the code](https://github.com/Abdullah-PyDev/SuperMario-8086)
+
+---
+
+<div align="center">
+
+<img src="./header.svg" alt="GET /abdullah → 200 OK: Abdullah Shafiq, Python Developer" width="100%">
+
+### You found a human API. Pick an endpoint. 👇
 
 </div>
 
 <details>
-<summary>📜 <b>About</b> — who is this?</summary>
+<summary><code>GET</code> <b>/inspiration</b> — why Sultan Mehmet?</summary>
+<br>
+
+At 21, Mehmed II took Constantinople. When a chain blocked the harbour, he had ships hauled over land to get around it. That's how I like to approach a blocked problem: find another route.
+
+</details>
+
+<details open>
+<summary><code>GET</code> <b>/about</b> — who is this?</summary>
 <br>
 
 I build backend applications and practical AI-powered systems using **Python**, **FastAPI** and **LLM integrations**.
@@ -36,8 +68,19 @@ I like turning AI capabilities into useful products: document intelligence, retr
 
 </details>
 
+<details open>
+<summary><code>GET</code> <b>/projects/ai</b> — AI that does real work</summary>
+<br>
+
+| Project | What it does | Built with |
+|---|---|---|
+| 📄 [**MemoAI**](https://github.com/Abdullah-PyDev/MemoAI) | Ask a PDF questions and get answers with page citations | FastAPI · React · FAISS · Groq |
+| 🕸️ [**Codependency**](https://github.com/Abdullah-PyDev/Codependency) *(early development)* | Graph RAG for codebases: parses Python repos today, plain-English Q&A is next | Python |
+
+</details>
+
 <details>
-<summary>📜 <b>Web</b> — products and websites</summary>
+<summary><code>GET</code> <b>/projects/web</b> — products and websites</summary>
 <br>
 
 | Project | What it is | See it |
@@ -52,7 +95,7 @@ I like turning AI capabilities into useful products: document intelligence, retr
 </details>
 
 <details>
-<summary>📜 <b>Low-Level</b> — close to the metal</summary>
+<summary><code>GET</code> <b>/projects/low-level</b> — close to the metal</summary>
 <br>
 
 | Project | What it is |
@@ -64,7 +107,7 @@ I like turning AI capabilities into useful products: document intelligence, retr
 </details>
 
 <details>
-<summary>📜 <b>Stack</b> — what's under the hood?</summary>
+<summary><code>GET</code> <b>/stack</b> — what's under the hood?</summary>
 <br>
 
 | Layer | Tools |
@@ -78,18 +121,25 @@ I like turning AI capabilities into useful products: document intelligence, retr
 </details>
 
 <details>
-<summary>📜 <b>Now</b> — what I'm learning</summary>
+<summary><code>POST</code> <b>/idea</b> — what happens when you bring me one?</summary>
 <br>
 
-Agentic AI · Google Agent Development Kit · Multi-agent workflows · Model Context Protocol · Docker and deployment · Production-ready AI engineering
+```mermaid
+flowchart LR
+    A([💡 Your idea]) --> B[FastAPI backend]
+    B --> C[Retrieval + LLM]
+    C --> D[Test & improve]
+    D --> E([🚀 Deployed])
+    D -.-> B
+```
 
 </details>
 
 <details>
-<summary>📜 <b>Inspiration</b> — why Sultan Mehmet?</summary>
+<summary><code>GET</code> <b>/now</b> — what I'm learning</summary>
 <br>
 
-At 21, Mehmed II took Constantinople. When a chain blocked the harbour, he had ships hauled over land to get around it. That's how I like to approach a blocked problem: find another route.
+Agentic AI · Google Agent Development Kit · Multi-agent workflows · Model Context Protocol · Docker and deployment · Production-ready AI engineering
 
 </details>
 
@@ -104,7 +154,7 @@ At 21, Mehmed II took Constantinople. When a chain blocked the harbour, he had s
 <!--LATEST:END-->
 
 <details open>
-<summary>📜 <b>Contact</b> — let's build something</summary>
+<summary><code>POST</code> <b>/contact</b> — let's build something</summary>
 <br>
 
 I'm open to **remote junior roles, internships and paid project work** in Python backends, FastAPI, RAG and LLM apps, and AI automation.
@@ -112,3 +162,11 @@ I'm open to **remote junior roles, internships and paid project work** in Python
 📫 [f250039@cfd.nu.edu.pk](mailto:f250039@cfd.nu.edu.pk) · 🌐 [Portfolio](https://abdullah-pydev.github.io/Nextgen-Portfolio/)
 
 </details>
+
+---
+
+<div align="center">
+
+*Building, learning, and shipping, one project at a time.*
+
+</div>
